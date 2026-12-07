@@ -4,11 +4,11 @@ A curated directory of social media scheduling, publishing, listening and analyt
 
 ## 📑 Table of Contents
 
-- [Agency Tools (3)](#agency-tools)
+- [Agency Tools (4)](#agency-tools)
 - [AI Social Content (3)](#ai-social-content)
 - [Open-Source & Self-Hosted (1)](#open-source--self-hosted)
-- [Scheduling & Publishing (9)](#scheduling--publishing)
-- [Social Analytics (3)](#social-analytics)
+- [Scheduling & Publishing (10)](#scheduling--publishing)
+- [Social Analytics (4)](#social-analytics)
 - [Social Listening (4)](#social-listening)
 
 
@@ -16,6 +16,7 @@ A curated directory of social media scheduling, publishing, listening and analyt
 
 - [Agorapulse](https://agorapulse.com/) - Agorapulse is a social media management solution for publishing, monitoring, and reporting. It includes a unified inbox, listening tools, and features tailored for agencies and marketing teams. ([Read more](/details/agorapulse.md)) `Paid` `Agency` `API` `Listening`
 - [Sendible](https://sendible.com/) - Sendible is a social media management platform built for agencies, offering scheduling, monitoring, and reporting across multiple client accounts. It includes white-label reporting and team collaboration tools. ([Read more](/details/sendible.md)) `Paid` `Agency` `API` `Scheduling`
+- [Senly](https://senly.io/) - Senly is an all-in-one marketing platform for agencies, freelancers and marketing teams. It combines content planning and publishing with client approvals, reporting, a CRM, bookings and invoicing in one workspace. ([Read more](/details/senly.md)) `Paid` `Agency` `Scheduling` `Analytics` `AI-Powered`
 - [Sprout Social](https://sproutsocial.com/) - Sprout Social is an all-in-one social media management platform for publishing, engagement, and analytics. It is designed for agencies and enterprises needing team collaboration, approval workflows, and detailed reporting. ([Read more](/details/sprout-social.md)) `Paid` `Enterprise` `API` `Agency`
 
 ## AI Social Content
@@ -39,12 +40,14 @@ A curated directory of social media scheduling, publishing, listening and analyt
 - [Publer](https://publer.io/) - Publer is a social media scheduling tool that allows users to create, organize, and publish posts across multiple networks. It includes features for bulk scheduling, recycling content, and basic analytics. ([Read more](/details/publer.md)) `Freemium` `Free Plan` `API` `Scheduling`
 - [SocialBee](https://socialbee.io/) - SocialBee is a social media management tool focused on content categorization and scheduling. It helps users recycle evergreen content and manage posting schedules for multiple profiles from one dashboard. ([Read more](/details/socialbee.md)) `Paid` `API` `Scheduling`
 - [SocialPilot](https://socialpilot.co/) - SocialPilot is a social media scheduling and marketing tool for small teams and agencies. It supports bulk scheduling, content curation, and social inbox management across major networks. ([Read more](/details/socialpilot.md)) `Paid` `Agency` `API` `Scheduling`
+- [SocialQ](https://socialq.richexplorer.com/) - SocialQ is a Mac and Windows publisher that posts Reels, captions and covers from a Google Drive folder to several Instagram accounts on per-account schedules, including trial reels. It suits creators and agencies who batch a week of content in one sitting. ([Read more](/details/socialq.md)) `Paid` `Scheduling` `Agency`
 
 ## Social Analytics
 
 - [Brandwatch](https://brandwatch.com/) - Brandwatch is an enterprise social intelligence platform for listening, analytics, and audience insights. It analyzes online conversations and provides data for marketing, research, and brand strategy. ([Read more](/details/brandwatch.md)) `Enterprise` `API` `AI-Powered` `Analytics`
 - [Iconosquare](https://iconosquare.com/) - Iconosquare is a social media analytics and management platform focused on Instagram, Facebook, TikTok, and LinkedIn. It offers scheduling, reporting, and audience insights for agencies and brands. ([Read more](/details/iconosquare.md)) `Paid` `API` `Analytics` `Scheduling`
 - [Keyhole](https://keyhole.co/) - Keyhole is a social media analytics and listening tool that tracks hashtags, URLs, and keywords across platforms. It provides real-time data, influencer tracking, and campaign reporting. ([Read more](/details/keyhole.md)) `Paid` `API` `Analytics` `Listening`
+- [TKMetrics](https://tkmetrics.com/) - TKMetrics is a TikTok analytics site with creator stats, hashtag trends and earnings estimates built from public TikTok data, showing the method behind each number. Profile lookups and comparisons are free; paid plans from $49/month add creator search with contact details, filters and CSV export. ([Read more](/details/tkmetrics.md)) `Freemium` `Analytics` `TikTok`
 
 ## Social Listening
 
